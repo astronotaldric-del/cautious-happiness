@@ -1,0 +1,23 @@
+||blogger.googleusercontent.com/img/$image
+||bp.blogspot.com/*/btn_close.gif$image
+
+sokuja.*##div.mx-auto.w-full.max-w-7xl.space-y-4.px-4.pt-6:has(div[aria-label="Advertisement"])
+sokuja.*##div.absolute.inset-0:has(div[aria-label="Advertisement"])
+sokuja.*##div.my-4.text-center:has(div[aria-label="Advertisement"])
+sokuja.*##div.fixed.bottom-0.left-0.right-0:has(div[aria-label="Advertisement"])
+sokuja.*##div.text-center:has(> div[aria-label="Advertisement"])
+
+samehadaku.*##div.announcement-box
+samehadaku.*###player-ad-overlay
+
+oploverz.*##div.mx-auto.max-w-screen-xl.pb-3.pt-4:has(div.whitespace-pre-line)
+oploverz.*##div.mx-auto.grid.w-full.max-w-screen-xl.grid-cols-1.items-stretch.justify-items-stretch.mb-5:has(div.contents)
+
+||kuronime.*/api/rs/site$domain=kuronime.*
+
+||img.nontonanimeid.*/wp-content/uploads/ikln/$image,domain=nontonanimeid.*
+nontonanimeid.*##div.adspost520
+nontonanimeid.*##a.tensai-link-wrapper
+
+otakudesu.*##div.iklan
+otakudesu.*###iklanbawah
